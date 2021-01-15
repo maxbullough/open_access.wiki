@@ -1,0 +1,1 @@
+Everything is open source. No license needed. Take what you need / want out of this repository. 😄 
